@@ -1,0 +1,8 @@
+{
+  "name": "SmartTax AI",
+  "description": "An intelligent tax filing application featuring AI-powered receipt scanning, real-time tax advice chat, and automated deduction optimization.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
